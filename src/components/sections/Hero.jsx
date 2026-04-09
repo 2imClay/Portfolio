@@ -72,10 +72,17 @@ const Hero = () => {
           <div className="relative w-72 h-72 md:w-96 md:h-96">
             <div className="absolute inset-0 bg-gradient-to-tr from-primary to-secondary rounded-full animate-[spin_10s_linear_infinite] blur-md opacity-50"></div>
             <div className="absolute inset-1 bg-background rounded-full overflow-hidden border-4 border-surface shadow-2xl">
-              {/* placeholder if avatar is missing */}
-              <div className="w-full h-full bg-gradient-to-br from-slate-700 to-slate-900 flex items-center justify-center text-4xl font-bold text-white/50">
-                {profileData.name.charAt(0)}
-              </div>
+              {profileData.avatar ? (
+                <img
+                  src={profileData.avatar}
+                  alt={profileData.name}
+                  className="w-full h-full object-cover"
+                />
+              ) : (
+                <div className="w-full h-full bg-gradient-to-br from-slate-700 to-slate-900 flex items-center justify-center text-4xl font-bold text-white/50">
+                  {profileData.name.charAt(0)}
+                </div>
+              )}
             </div>
           </div>
         </motion.div>
