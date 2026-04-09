@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "title": "Xây dựng Web Fullstack với Java Spring Boot và React",
+    "slug": "java-springboot-react-fullstack",
+    "date": "2025-04-09",
+    "excerpt": "Chia sẻ cách xây dựng ứng dụng web fullstack sử dụng Spring Boot làm backend và React làm frontend, kết nối REST API và quản lý dữ liệu với MySQL.",
+    "tags": [
+      "Java",
+      "Spring Boot",
+      "React",
+      "Fullstack"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Xây dựng ứng dụng order quán cafe bằng QR với Flutter",
+    "slug": "flutter-qr-order-app",
+    "date": "2026-02-05",
+    "excerpt": "Tìm hiểu cách xây dựng ứng dụng mobile order tại bàn bằng QR code với Flutter, gọi API từ Spring Boot và quản lý trạng thái đơn hàng.",
+    "tags": [
+      "Flutter",
+      "Mobile",
+      "QR Code",
+      "Spring Boot"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Làm quen Android Native với Java",
+    "slug": "android-native-java-co-ban",
+    "date": "2026-03-20",
+    "excerpt": "Các kiến thức cơ bản khi bắt đầu lập trình Android Native bằng Java như Activity, Layout XML, Navigation và xử lý sự kiện.",
+    "tags": [
+      "Android",
+      "Java",
+      "Mobile"
+    ]
+  }
+]

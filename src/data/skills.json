@@ -1,0 +1,47 @@
+[
+  {
+    "category": "Frontend",
+    "items": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "ReactJS",
+      "Tailwind CSS",
+      "Bootstrap",
+      "JSP"
+    ]
+  },
+  {
+    "category": "Backend",
+    "items": [
+      "Java",
+      "Spring Boot",
+      "Spring MVC",
+      "RESTful API"
+    ]
+  },
+  {
+    "category": "Mobile",
+    "items": [
+      "Flutter",
+      "Android (Java)",
+      "Mobile UI",
+      "QR Code Integration"
+    ]
+  },
+  {
+    "category": "Database",
+    "items": [
+      "MySQL"
+    ]
+  },
+  {
+    "category": "Tools & Workflow",
+    "items": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Postman"
+    ]
+  }
+]

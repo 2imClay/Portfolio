@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "title": "PetStore Web Application",
+    "description": "Website bán thú cưng và phụ kiện với chức năng quản lý sản phẩm, danh mục, giỏ hàng, đặt hàng và quản lý người dùng. Xây dựng theo mô hình MVC với backend Java và giao diện web responsive.",
+    "image": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&q=80&w=600",
+    "category": "Web",
+    "tags": [
+      "React",
+      "Spring Boot",
+      "Java",
+      "MySQL",
+      "TailwindCSS"
+    ],
+    "githubUrl": "https://github.com/2imClay/petstore-web.git",
+    "demoUrl": ""
+  },
+  {
+    "id": 2,
+    "title": "ElecStore - E-Commerce Website",
+    "description": "Website thương mại điện tử bán thiết bị điện tử với các chức năng: xem sản phẩm, tìm kiếm, giỏ hàng, đặt hàng, quản lý đơn hàng và trang admin. Backend xây dựng bằng Java Spring Boot, frontend sử dụng React.",
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=600",
+    "category": "Web",
+    "tags": [
+      "Java",
+      "Spring MVC",
+      "MySQL",
+      "Bootstrap",
+      "JSP"
+    ],
+    "githubUrl": "https://github.com/2imClay/ElecStore.git",
+    "demoUrl": ""
+  },
+  {
+    "id": 3,
+    "title": "Coffee QR Order Mobile App",
+    "description": "Ứng dụng mobile order đồ uống bằng QR tại bàn cho quán cafe. Khách quét QR để xem menu, đặt món; nhân viên quản lý đơn theo trạng thái. Đang phát triển bằng Flutter với backend Java Spring Boot.",
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=600",
+    "category": "Mobile",
+    "tags": [
+      "Flutter",
+      "Spring Boot",
+      "Java",
+      "REST API",
+      "QR Code"
+    ],
+    "githubUrl": "",
+    "demoUrl": ""
+  },
+  {
+    "id": 4,
+    "title": "Monopoly Web Game",
+    "description": "Game Monopoly chạy trên trình duyệt được xây dựng bằng HTML, CSS và JavaScript thuần. Tập trung luyện logic game như di chuyển người chơi, mua đất, tính tiền thuê và xử lý luật chơi cơ bản.",
+    "image": "https://images.unsplash.com/photo-1606503825008-909a67e63c3d?auto=format&fit=crop&q=80&w=600",
+    "category": "Web",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Game Logic"
+    ],
+    "githubUrl": "https://github.com/2imClay/Monopoly.git",
+    "demoUrl": ""
+  },
+  {
+    "id": 5,
+    "title": "Android Native App (Java)",
+    "description": "Ứng dụng Android Native viết bằng Java với các chức năng cơ bản: UI, navigation, xử lý sự kiện và gọi API. Dự án dùng để học và rèn luyện phát triển mobile.",
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=600",
+    "category": "Mobile",
+    "tags": [
+      "Android",
+      "Java",
+      "XML",
+      "Mobile"
+    ],
+    "githubUrl": "https://github.com/21130168/Mobile-programming.git",
+    "demoUrl": ""
+  }
+]
